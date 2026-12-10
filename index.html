@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <meta name="theme-color" content="#652419" />
+    <meta name="description" content="Estudio de diseño gráfico creativo: branding, diseño editorial, redes sociales, merchandising y fotografía, siempre con storytelling." />
+    <meta property="og:title" content="Republi-k de los Cocos | Estudio de diseño gráfico" />
+    <meta property="og:description" content="Ideas frescas, historias que se quedan." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_EC" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&family=Dokdo&display=swap" rel="stylesheet" />
+    <title>Republi-k de los Cocos | Estudio de diseño gráfico</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="site-header">
+        <a class="brand" href="#inicio" aria-label="Republi-k de los Cocos, inicio">
+          <img class="brand-logo" src="./src/assets/logo/Logo-Blanco.svg" data-light-logo="./src/assets/logo/Logo-Cafe.svg" alt="Republi-k de los Cocos" />
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+        <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+          <a href="#filosofia">Quiénes somos</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#nosotras">Nosotras</a>
+          <a class="nav-contact" href="#contacto">Contáctanos <span aria-hidden="true">↗</span></a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="inicio" aria-label="Presentación">
+          <div class="hero-slide is-active" data-slide="0">
+            <img class="hero-background" src="./src/assets/images/iPhone_Mockup_4.png" alt="" fetchpriority="high" />
+            <div class="hero-copy"><p class="eyebrow">Estudio de Diseño · Ecuador</p><h1 class="hero-title-wide">CREAMOS<br />CONTENIDO PARA<br />REDES SOCIALES</h1><p class="hero-subtitle">Intti | Panadería y Repostería</p></div>
+            <span class="hero-index">01 <i>/</i> 04</span>
+          </div>
+          <div class="hero-slide" data-slide="1" aria-hidden="true"><img class="hero-background" src="./src/assets/images/Coffee_Brand_Mockup_6.png" alt="" /><div class="hero-copy"><p class="eyebrow">Estudio de Diseño · Ecuador</p><h2>OFRECEMOS<br />BRANDING</h2><p class="hero-subtitle">La Avena Amena</p></div><span class="hero-index">02 <i>/</i> 04</span></div>
+          <div class="hero-slide" data-slide="2" aria-hidden="true"><img class="hero-background" src="./src/assets/images/Square_Sticker_Mockup_3.png" alt="" /><div class="hero-copy"><p class="eyebrow">Estudio de Diseño · Ecuador</p><h2>IDENTIDAD<br />VISUAL</h2><p class="hero-subtitle">Intti | Panadería y Repostería</p></div><span class="hero-index">03 <i>/</i> 04</span></div>
+          <div class="hero-slide" data-slide="3" aria-hidden="true"><img class="hero-background" src="./src/assets/images/7.png" alt="" /><div class="hero-copy"><p class="eyebrow">Estudio de Diseño · Ecuador</p><h2>PRODUCTOS<br />EDITORIALES</h2><p class="hero-subtitle">Revista experimental</p></div><span class="hero-index">04 <i>/</i> 04</span></div>
+          <div class="hero-controls"><button class="hero-arrow" data-prev aria-label="Diapositiva anterior"><img src="./src/assets/icons/icon_back_outline.svg" alt="" aria-hidden="true" /></button><div class="hero-dots" aria-label="Elegir diapositiva"><button class="is-active" aria-label="Diapositiva 1"></button><button aria-label="Diapositiva 2"></button><button aria-label="Diapositiva 3"></button><button aria-label="Diapositiva 4"></button></div><button class="hero-arrow" data-next aria-label="Siguiente diapositiva"><img src="./src/assets/icons/icon_next_outline.svg" alt="" aria-hidden="true" /></button></div>
+        </section>
+
+        <section class="philosophy section-pad" id="filosofia">
+          <div class="section-label"><span>01 / QUIÉNES SOMOS</span><span>¿POR QUÉ COCOS?</span></div>
+          <div class="philosophy-grid">
+            <div class="philosophy-title"><p class="eyebrow">DURAS POR FUERA, LLENAS DE IDEAS POR DENTRO</p><h2>Tenemos<br />coco para<br /><em>crear.</em></h2><img class="philosophy-mark" src="./src/assets/logo/Logo-Icono-Cafe.svg" alt="" aria-hidden="true" /></div>
+            <div class="philosophy-content" id="philosophy-panel" role="tabpanel" aria-labelledby="philosophy-tab-1" tabindex="0">
+              <p class="lead" id="philosophy-lead">¿Por qué somos Cocos? Porque detrás de una apariencia sencilla puede existir un universo entero de ideas por descubrir.</p>
+              <p id="philosophy-description">Ser cocos es ser firmes en nuestra estructura, frescas y creativas en nuestro interior. Somos una mezcla de organización, autenticidad y creatividad que busca romper esquemas y acompañar a marcas que se atreven a ser diferentes.</p>
+            </div>
+            <div class="values" role="tablist" aria-label="Conoce nuestra esencia">
+              <button class="philosophy-tab is-active" id="philosophy-tab-1" type="button" role="tab" aria-selected="true" aria-controls="philosophy-panel" tabindex="0"><span>01</span><strong>¿Por qué somos cocos?</strong></button>
+              <button class="philosophy-tab" id="philosophy-tab-2" type="button" role="tab" aria-selected="false" aria-controls="philosophy-panel" tabindex="-1"><span>02</span><strong>Nuestros valores</strong></button>
+              <button class="philosophy-tab" id="philosophy-tab-3" type="button" role="tab" aria-selected="false" aria-controls="philosophy-panel" tabindex="-1"><span>03</span><strong>Misión / Visión</strong></button>
+              <button class="philosophy-tab" id="philosophy-tab-4" type="button" role="tab" aria-selected="false" aria-controls="philosophy-panel" tabindex="-1"><span>04</span><strong>Valor agregado</strong></button>
+            </div>
+          </div>
+          <div class="marquee" aria-hidden="true"><div>IDEAS CON HISTORIA <b>✳</b> DISEÑO CON CORAZÓN <b>✳</b> IDEAS CON HISTORIA <b>✳</b> DISEÑO CON CORAZÓN <b>✳</b> IDEAS CON HISTORIA <b>✳</b> DISEÑO CON CORAZÓN <b>✳</b> IDEAS CON HISTORIA <b>✳</b> DISEÑO CON CORAZÓN <b>✳</b> IDEAS CON HISTORIA <b>✳</b> DISEÑO CON CORAZÓN <b>✳</b> IDEAS CON HISTORIA <b>✳</b> DISEÑO CON CORAZÓN <b>✳</b> IDEAS CON HISTORIA <b>✳</b> DISEÑO CON CORAZÓN <b>✳</b> IDEAS CON HISTORIA <b>✳</b> DISEÑO CON CORAZÓN <b>✳</b> IDEAS CON HISTORIA <b>✳</b> DISEÑO CON CORAZÓN <b>✳</b> IDEAS CON HISTORIA <b>✳</b> DISEÑO CON CORAZÓN <b>✳</b> IDEAS CON HISTORIA <b>✳</b> DISEÑO CON CORAZÓN <b>✳</b> IDEAS CON HISTORIA <b>✳</b> DISEÑO CON CORAZÓN <b>✳</b></div></div>
+        </section>
+
+        <section class="services section-pad" id="servicios">
+          <div class="section-label"><span>02 / LO QUE HACEMOS</span><span>UN BUEN PROYECTO EMPIEZA CON UNA HISTORIA</span></div>
+          <div class="services-heading"><div><p class="eyebrow">DE LA IDEA A LO INOLVIDABLE</p><h2>¿Qué hacemos<br /><em>con tu idea?</em></h2></div><p>Movemos las piezas hasta encontrar la mezcla perfecta. Elige un servicio y mira hacia dónde nos lleva.</p></div>
+          <div class="service-explorer">
+            <div class="service-wheel">
+              <img class="wheel-eye" id="wheel-eye" src="./src/assets/icons/icon-ojos-1.svg" alt="" aria-hidden="true" />
+              <div class="service-tabs" role="tablist" aria-label="Nuestros servicios">
+                <button class="service-node node-0 is-active" id="service-tab-1" type="button" role="tab" aria-selected="true" aria-controls="service-panel" tabindex="0" data-service="0"><span>01</span><b>BRANDING</b></button>
+                <button class="service-node node-1" id="service-tab-2" type="button" role="tab" aria-selected="false" aria-controls="service-panel" tabindex="-1" data-service="1"><span>02</span><b>EDITORIAL</b></button>
+                <button class="service-node node-2" id="service-tab-3" type="button" role="tab" aria-selected="false" aria-controls="service-panel" tabindex="-1" data-service="2"><span>03</span><b>REDES</b></button>
+                <button class="service-node node-3" id="service-tab-4" type="button" role="tab" aria-selected="false" aria-controls="service-panel" tabindex="-1" data-service="3"><span>04</span><b>MERCH</b></button>
+                <button class="service-node node-4" id="service-tab-5" type="button" role="tab" aria-selected="false" aria-controls="service-panel" tabindex="-1" data-service="4"><span>05</span><b>FOTO</b></button>
+              </div>
+            </div>
+            <article class="service-detail" id="service-panel" role="tabpanel" aria-labelledby="service-tab-1" aria-live="polite"><span class="detail-number">SERVICIO 01</span><div class="detail-illustration" aria-hidden="true"><img src="./src/assets/icons/icon-foco.svg" alt="" /></div><h3>Branding e Identidad Visual</h3><p>Construimos identidades visuales auténticas y coherentes que transmiten la esencia, personalidad y valores de cada marca.</p></article>
+          </div>
+        </section>
+
+        <section class="projects section-pad" id="proyectos">
+          <div class="section-label"><span>03 / PROYECTOS</span><span>CADA PROYECTO CUENTA ALGO</span></div>
+          <div class="projects-heading"><div><p class="eyebrow">DISEÑO CON PROPÓSITO</p><h2>Ideas que<br /><em>toman forma.</em></h2></div><p>Una selección de marcas, piezas y universos visuales que nacieron para contar algo distinto.</p></div>
+          <div class="projects-grid" aria-label="Collage de proyectos">
+            <figure class="project-card"><img src="./src/assets/images/2.png" alt="Pieza gráfica de proyecto, imagen 2" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/3.png" alt="Pieza gráfica de proyecto, imagen 3" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/4.png" alt="Pieza gráfica de proyecto, imagen 4" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/5.png" alt="Pieza gráfica de proyecto, imagen 5" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/6.png" alt="Pieza gráfica de proyecto, imagen 6" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/7.png" alt="Diseño editorial para una revista experimental" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/8.png" alt="Pieza gráfica de proyecto, imagen 8" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/9.png" alt="Pieza gráfica de proyecto, imagen 9" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/10.png" alt="Pieza gráfica de proyecto, imagen 10" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/Bag_Chair_Mockup_%203.png" alt="Mockup de una bolsa y silla con identidad de marca" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/Bread_Bag_Mockup_3.png" alt="Mockup de empaque para panadería" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/Coffee_Brand_Mockup_6.png" alt="Mockup de identidad para una marca de café" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/Cup_Holder_4.png" alt="Mockup de portavasos con diseño de marca" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/Free_Delivery_Bag_Mockup_1.png" alt="Mockup de bolsa para entregas" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/Gift_Box_Mockup_1.png" alt="Mockup de caja de regalo con identidad visual" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/iPhone_Mockup_4.png" alt="Diseño de contenido para redes sociales en un teléfono" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/Signboard_Mockup_2.png" alt="Mockup de letrero para una identidad de marca" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/Sliding_Box_Mockup_5.png" alt="Mockup de empaque deslizante" loading="lazy" decoding="async" /></figure>
+            <figure class="project-card"><img src="./src/assets/images/Square_Sticker_Mockup_3.png" alt="Mockup de stickers cuadrados con identidad visual" loading="lazy" decoding="async" /></figure>
+          </div>
+        </section>
+
+        <section class="team section-pad" id="nosotras">
+          <div class="section-label"><span>04 / LA JUNTA PALMERA</span><span>MUCHO CEREBRO, UN POCO DE LOCURA</span></div>
+          <div class="team-heading"><p class="eyebrow">CUATRO CABEZAS, UN MISMO COCO</p><h2>Hola, somos<br /><em>las de las ideas.</em></h2><p>Nos gusta hacer las cosas con intención, escuchar antes de diseñar y celebrar cada pequeño gran proyecto.</p></div>
+          <div class="team-grid">
+            <article class="team-card team-lia" tabindex="0"><div class="team-photo-wrap"><img class="team-photo" src="./src/assets/images/Lia.png" alt="Lia, gestora de cuentas" loading="lazy" decoding="async" /><div class="team-postcard"><h3>Lia</h3><p>Construye relaciones con nuestros aliados, escucha sus necesidades y conecta sus ideas con soluciones creativas.</p></div></div><div class="team-meta"><div><h3>Lia</h3><p>GESTORA DE CUENTAS</p></div><span>01</span></div></article>
+            <article class="team-card team-mica" tabindex="0"><div class="team-photo-wrap"><img class="team-photo" src="./src/assets/images/Mika.png" alt="Mica, directora creativa" loading="lazy" decoding="async" /><div class="team-postcard"><h3>Mica</h3><p>Imagina, propone y da dirección a cada idea, convirtiendo conceptos en propuestas visuales con personalidad propia.</p></div></div><div class="team-meta"><div><h3>Mica</h3><p>DIRECTORA CREATIVA</p></div><span>02</span></div></article>
+            <article class="team-card team-kati" tabindex="0"><div class="team-photo-wrap"><img class="team-photo" src="./src/assets/images/Kathy.png" alt="Kathi, gestora de proyectos" loading="lazy" decoding="async" /><div class="team-postcard"><h3>Kathi</h3><p>Conecta cada pieza del proceso, coordina al equipo y procura que las ideas avancen con orden y propósito.</p></div></div><div class="team-meta"><div><h3>Kathi</h3><p>GESTORA DE PROYECTOS</p></div><span>03</span></div></article>
+            <article class="team-card team-ammy" tabindex="0"><div class="team-photo-wrap"><img class="team-photo" src="./src/assets/images/Ammy.png" alt="Ammy, gestora de producción y finanzas" loading="lazy" decoding="async" /><div class="team-postcard"><h3>Ammy</h3><p>Mantiene las ideas en movimiento, organizando recursos, tiempos y presupuestos para que cada proyecto tome forma.</p></div></div><div class="team-meta"><div><h3>Ammy</h3><p>GESTORA DE PRODUCCIÓN Y FINANZAS</p></div><span>04</span></div></article>
+          </div>
+        </section>
+
+        <section class="contact" id="contacto">
+          <div class="contact-inner"><p class="eyebrow">TU IDEA YA NOS ESTÁ GUSTANDO</p><h2>¿Y si hacemos<br /><em>algo bonito?</em></h2><p>Cuéntanos qué tienes en mente. Nosotras ponemos el coco, las ganas y un cafecito.</p><a class="button button-light" href="https://wa.me/593987336646" target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp <span>↗</span></a><div class="contact-links"><a href="mailto:republikdeloscocos@gmail.com">republikdeloscocos@gmail.com</a><a href="https://instagram.com/republikdeloscocos" target="_blank" rel="noopener noreferrer">@republikdeloscocos ↗</a></div></div>
+        </section>
+
+        <section class="brand-transition" aria-label="Identidad de Republik de los Cocos">
+          <img class="brand-transition-logo" src="./src/assets/icons/logo%20anima%20blanco.gif" alt="Republik de los Cocos" />
+          <div class="brand-transition-art" aria-hidden="true">
+            <img class="transition-decor decor-flower" src="./src/assets/illustrations/icon-flor.svg" alt="" />
+            <img class="transition-decor decor-spark" src="./src/assets/illustrations/icon-destello.svg" alt="" />
+            <img class="transition-decor decor-leaf" src="./src/assets/illustrations/icon-rama.svg" alt="" />
+            <img class="transition-decor decor-spiral" src="./src/assets/illustrations/icon-espiral.svg" alt="" />
+            <img class="transition-decor decor-star" src="./src/assets/illustrations/icon-estrella.svg" alt="" />
+            <img class="transition-decor decor-eye" src="./src/assets/icons/icon-ojos-1.svg" alt="" />
+            <img class="transition-decor" src="./src/assets/illustrations/icon-flor-2.svg" alt="" />
+            <img class="transition-decor" src="./src/assets/illustrations/icon-rama-2.svg" alt="" />
+            <img class="transition-decor" src="./src/assets/illustrations/icon-espiral-flecha.svg" alt="" />
+            <img class="transition-decor" src="./src/assets/illustrations/icon-rayon-2.svg" alt="" />
+            <img class="transition-decor" src="./src/assets/illustrations/icon-rayon-4.svg" alt="" />
+            <img class="transition-decor" src="./src/assets/illustrations/icon-zigzag.svg" alt="" />
+            <img class="transition-decor" src="./src/assets/illustrations/icon-globo-texto.svg" alt="" />
+            <img class="transition-decor" src="./src/assets/illustrations/icon-puntos.svg" alt="" />
+            <img class="transition-decor" src="./src/assets/icons/icon-foco.svg" alt="" />
+            <img class="transition-decor" src="./src/assets/icons/icon-camara.svg" alt="" />
+            <img class="transition-decor" src="./src/assets/icons/icon-megafono.svg" alt="" />
+            <img class="transition-decor" src="./src/assets/icons/icon-papel.svg" alt="" />
+            <img class="transition-decor" src="./src/assets/illustrations/icon-circulo.svg" alt="" />
+            <img class="transition-decor" src="./src/assets/illustrations/icon-flecha-curva.svg" alt="" />
+          </div>
+        </section>
+        <footer class="footer"><a class="footer-brand" href="#inicio" aria-label="Republi-k de los Cocos, volver al inicio"><img src="./src/assets/logo/Logo-Blanco.svg" alt="" /></a><span>Hecho con el corazón y el coco<br />Cuenca - Ecuador</span><a href="#inicio">VOLVER ARRIBA ↑</a><span class="copyright">© <span id="year"></span></span></footer>
+      </main>
+    </div>
+    <script defer src="./src/main.js"></script>
+  </body>
+</html>
