@@ -170,4 +170,29 @@ window.addEventListener('scroll', syncHeaderContrast, { passive: true });
 window.addEventListener('resize', syncHeaderContrast);
 syncHeaderContrast();
 
+const projectLightbox = document.querySelector('.project-lightbox');
+const lightboxImage = projectLightbox.querySelector('.lightbox-image');
+document.querySelectorAll('.project-card').forEach(card => {
+  const image = card.querySelector('img');
+  card.tabIndex = 0;
+  card.setAttribute('role', 'button');
+  card.setAttribute('aria-label', `Ampliar imagen: ${image.alt}`);
+  const openImage = () => {
+    lightboxImage.src = image.currentSrc || image.src;
+    lightboxImage.alt = image.alt;
+    projectLightbox.showModal();
+  };
+  card.addEventListener('click', openImage);
+  card.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      openImage();
+    }
+  });
+});
+projectLightbox.querySelector('.lightbox-close').addEventListener('click', () => projectLightbox.close());
+projectLightbox.addEventListener('click', event => {
+  if (event.target === projectLightbox) projectLightbox.close();
+});
+
 document.querySelector('#year').textContent = new Date().getFullYear();
